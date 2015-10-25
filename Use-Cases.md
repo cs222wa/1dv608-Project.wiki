@@ -30,6 +30,6 @@
 * Fill in the fabric dimensions in the form in cm.
 * Pick skirt model ”Half Cirkle”.
 * Click ”Calculate” button.
-* n image of the pattern for a Half Cirkle skirt is displayed along with the calculated measurements and the minimum required measurements of the fabric which will be needed along with folding instructions. 
+* An image of the pattern for a Half Cirkle skirt is displayed along with the calculated measurements and the minimum required measurements of the fabric which will be needed along with folding instructions. 
 * A message is displayed telling the user if the fabric is enough to make the skirt or not, along with the margins between the pattern and the fabric. 
 
