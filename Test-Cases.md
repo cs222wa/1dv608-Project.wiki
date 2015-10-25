@@ -1,7 +1,9 @@
 # Test Cases
 
 ## Test Case 1 – Inget angivet midjemått
-|Instruktioner | Förväntat Resultat | Faktiskt Resultat | Test Pass/Fail |
+
+Instruktioner | Förväntat Resultat | Faktiskt Resultat | Test Pass/Fail 
+------------- | ------------------ | ----------------- | -------------
 |Knappen Calculate klickas i utan att midjemått angivits| Ett felmeddelande visas. Inga instruktioner hämtas ut| - | - | 	
 
 ## Test Case 2 – 
