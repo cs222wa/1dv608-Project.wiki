@@ -1,31 +1,35 @@
  
 # Use Cases
 
-## Use Case 1 – Full Cirkle utan tygmått
-* Skriv in ett midjemått (omkrets) i cm.
-* Välj kjol-alternativet ”Full Cirkle”.
-* Klicka på ”Calculate”.
-* En bild på mönstret till en Full Cirkle kjol skall visas upp tillsammans med de kalkylerade måtten och minimum storleken på det tyg som kommer krävas, samt viknings-instruktioner.
+## Use Case 1 – Full Circle without fabric measurements
+* Fill in a waist measurement (circumference) in the form in cm.
+* Fill in a desired skirt length in the form in cm.
+* Pick skirt model ”Full Cirkle”.
+* Click ”Calculate” button.
+* An image of the pattern for a Full Circle skirt is displayed along with the calculated measurements and the minimum required measurements of the fabric which will be needed along with folding instructions. 
 
-## Use Case 2 – Half Cirkle utan tygmått
-* Skriv in ett midjemått (omkrets) i cm.
-* Välj kjol-alternativet ”Half Cirkle”.
-* Klicka på ”Calculate”.
-* En bild på mönstret till en Half Cirkle kjol skall visas upp tillsammans med de kalkylerade måtten och minimum storleken på det tyg som kommer krävas, samt viknings-instruktioner.
+## Use Case 2 – Half Cirkle without fabric measurements
+* Fill in a waist measurement (circumference) in the form in cm.
+* Fill in a desired skirt length in the form in cm.
+* Pick skirt model ”Half Cirkle”.
+* Click ”Calculate” button.
+* An image of the pattern for a Half Cirkle skirt is displayed along with the calculated measurements and the minimum required measurements of the fabric which will be needed along with folding instructions. 
 
 ## Use Case 3 – Full Cirkle inklusive tygmått
-* Skriv in ett midjemått (omkrets) i cm.
-* Ange tygets dimensioner i cm.
-* Välj kjol-alternativet ”Full Cirkle”.
-* Klicka på ”Calculate”.
-* En bild på mönstret till en Full Cirkle kjol skall visas upp tillsammans med de kalkylerade måtten samt viknings-instruktioner.
-* Ett meddelande kommer visas som talar om ifall tyget kommer räcka till att sy kjolen eller inte, samt vilka marginaler som skiljer mellan tyget och mönstret.
+* Fill in a waist measurement (circumference) in the form in cm.
+* Fill in a desired skirt length in the form in cm.
+* Fill in the fabric dimensions in the form in cm.
+* Pick skirt model ”Full Cirkle”.
+* Click ”Calculate” button.
+* An image of the pattern for a Full Cirkle skirt is displayed along with the calculated measurements and the minimum required measurements of the fabric which will be needed along with folding instructions. 
+* A message is displayed telling the user if the fabric is enough to make the skirt or not, along with the margins between the pattern and the fabric. 
 
 ## Use Case 4 – Half Cirkle inklusive tygmått
-* Skriv in ett midjemått (omkrets) i cm.
-* Ange tygets dimensioner i cm.
-* Välj kjol-alternativet ”Half Cirkle”.
-* Klicka på ”Calculate”.
-* En bild på mönstret till en Half Cirkle kjol skall visas upp tillsammans med de kalkylerade måtten samt viknings-instruktioner.
-* Ett meddelande kommer visas som talar om ifall tyget kommer räcka till att sy kjolen eller inte, samt vilka marginaler som skiljer mellan tyget och mönstret.
+* Fill in a waist measurement (circumference) in the form in cm.
+* Fill in a desired skirt length in the form in cm.
+* Fill in the fabric dimensions in the form in cm.
+* Pick skirt model ”Half Cirkle”.
+* Click ”Calculate” button.
+* n image of the pattern for a Half Cirkle skirt is displayed along with the calculated measurements and the minimum required measurements of the fabric which will be needed along with folding instructions. 
+* A message is displayed telling the user if the fabric is enough to make the skirt or not, along with the margins between the pattern and the fabric. 
 
