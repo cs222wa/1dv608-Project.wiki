@@ -62,4 +62,36 @@ Skirt model Full Circle is selected and the form is filled out with valid inform
 Instructions | Expected Results | 
 ------------ | ---------------- | 
 Skirt model Half Circle is selected and the form is filled out with valid information that's already been stored and is visible in the previous calculations list. Calculations button is clicked. | The pattern with correct folding instructions and calculated radius, length and minimum fabric measurements is displayed. The previously intered information is saved in the calculation form along with the skirt type selection. The skirt is NOT stored in the list of previous calculations. | 	
+
+## Test Case 2.5 – Maximum numbers of saved calculations
+Instructions | Expected Results | 
+------------ | ---------------- | 
+Eleven unique calculations are made are attempted to be stored in the calculations list. | When the eleventh calculation is entered the first calculation is deleted and the eleventh is added to the list instead. |
+
+## Test Case 2.6 – Generate pattern from saved calculation
+Instructions | Expected Results | 
+------------ | ---------------- | 
+A stored pattern link in the stored patterns list is clicked. | The pattern with correct folding instructions and calculated radius, length and minimum fabric measurements is displayed. The relevant information for the calculation is saved in the calculation form along with the skirt type selection for the skirt. The skirt is NOT stored a second time in the list of previous calculations.|  	
+
+
+##Browser Testing
+
+### Test Case 3.1 – Session List - reloaded page
+
+Instructions | Expected Results | 
+------------ | ---------------- | 
+|The window is reloaded, using f5 or ctrl+f5 | The page is re-loaded and the same pattern is displayed |	
+
+### Test Case 3.2 – Session List & Pattern Generation - closed tab
+
+Instructions | Expected Results | 
+------------ | ---------------- | 
+|The tab is closed, then the page is re-opened in a new tag. | The page is loaded, no pattern, instructions or calculations are displayed. The list of previous calculations remains. |
+
+### Test Case 3.3 – Session List & Pattern Generation - closed browser
+
+Instructions | Expected Results | 
+------------ | ---------------- | 
+|The browser is closed, then the page is re-opened after the browser is restarted. | The page is loaded, no pattern, instructions or calculations are displayed. The list of previous calculations has been cleared. |	
+
 			
