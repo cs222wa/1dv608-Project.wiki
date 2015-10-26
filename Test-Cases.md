@@ -6,37 +6,37 @@
 
 Instructions | Expected Results | 
 ------------ | ---------------- | 
-|The Calculate button is clicked without a waist measurement being filled out| An error message is shown that a waist measurement needs to be entered. No pattern, instructions or calculation is displayed | - | - | 	
+|The Calculate button is clicked without a waist measurement input | An error message is shown that a waist measurement must be entered. No pattern, instructions or calculation is displayed |	
 
 ## Test Case 1.2 – No skirt length
 Instructions | Expected Results | 
 ------------ | ---------------- | 
--------------| ---------------- | 				
+The Calculate button is clicked without a skirt length input | An error message is shown that a skirt length must be entered. No pattern, instructions or calculation is displayed | 				
 
 ## Test Case 1.3 – No input
 Instructions | Expected Results | 
 ------------ | ---------------- | 
--------------| ---------------- | 	
+The Calculate button is clicked without any input | An error message is shown that a waist measurement and a skirt length must be entered. No pattern, instructions or calculation is displayed | 	
 
 ## Test Case 1.4 – Waist measurement not valid
 Instructions | Expected Results | 
 ------------ | ---------------- | 
--------------| ---------------- | 
+Waist measurement input is written with letters or invalid characters and the Calculate button is clicked. | An error message is shown that the entered value for waist measurement is not a valid number. No pattern, instructions or calculation is displayed | 
 
 ## Test Case 1.5 – Skirt length not valid
 Instructions | Expected Results |  
 ------------ | ---------------- |
--------------| ---------------- |  
+Skirt length input is written with letters or invalid characters and the Calculate button is clicked.| An error message is shown that the entered value for skirt length is not a valid number. No pattern, instructions or calculation is displayed |  
 
 ## Test Case 1.6 – Waist measurement too low
 Instructions | Expected Results | 
 ------------ | ---------------- | 
--------------| ---------------- | 
+Waist measurement input is 10 or lower. Calculate button is clicked. | An error message is shown that the entered value for waist measurement is too low. No pattern, instructions or calculation is displayed | 
 
 ## Test Case 1.7 – Skirt length too low
 Instructions | Expected Results |  
 ------------ | ---------------- | 
--------------| ---------------- | 	
+Skirt length input is 10 or lower. Calculate button is clicked. | An error message is shown that the entered value for Skirt length is too low. No pattern, instructions or calculation is displayed | 	
 			
 ##Positive Testing
 
