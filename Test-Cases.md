@@ -43,13 +43,13 @@ Skirt length input is 10 or lower. Calculate button is clicked. | An error messa
 ## Test Case 2.1 – Full Circle Skirt Calculation
 Instructions | Expected Results | 
 ------------ | ---------------- |
--------------| ---------------- |	
+Form is filled out with valid information and skirt model Full Circle is selected. Calculations button is clicked. | A pattern with correct folding instructions and calculated radius, length and minimum fabric measurements is displayed. The previously intered information is saved in the calculation form along with the skirt type selection. The skirt is stored in the list of previous calculations. |	
 			
 
 ## Test Case 2.2 –  Half Circle Skirt Calculation
 Instructions | Expected Results |  
 ------------ | ---------------- |
--------------| ---------------- |	
+Form is filled out with valid information and skirt model Half Circle is selected. Calculations button is clicked.| A pattern with correct folding instructions and calculated radius, length and minimum fabric measurements is displayed. The previously intered information is saved in the calculation form along with the skirt type selection. The skirt is stored in the list of previous calculations. |	
 			
 
 ## Test Case 2.3 – Repeated Full Circle Skirt Calculation 
