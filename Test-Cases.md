@@ -55,11 +55,11 @@ Form is filled out with valid information and skirt model Half Circle is selecte
 ## Test Case 2.3 – Repeated Full Circle Skirt Calculation 
 Instructions | Expected Results |
 ------------ | ---------------- | 
--------------| ---------------- | 	
+Skirt model Full Circle is selected and the form is filled out with valid information that's already been stored and is visible in the previous calculations list. Calculations button is clicked. | The pattern with correct folding instructions and calculated radius, length and minimum fabric measurements is displayed. The previously intered information is saved in the calculation form along with the skirt type selection. The skirt is NOT stored in the list of previous calculations. | 	
 			
 
 ## Test Case 2.4 – Repeated Half Circle Skirt Calculation
 Instructions | Expected Results | 
 ------------ | ---------------- | 
--------------| ---------------- | 	
+Skirt model Half Circle is selected and the form is filled out with valid information that's already been stored and is visible in the previous calculations list. Calculations button is clicked. | The pattern with correct folding instructions and calculated radius, length and minimum fabric measurements is displayed. The previously intered information is saved in the calculation form along with the skirt type selection. The skirt is NOT stored in the list of previous calculations. | 	
 			
