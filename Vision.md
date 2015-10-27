@@ -7,7 +7,7 @@ These are formulas that I tend to forget in between the times I make a new skirt
 ## Solution
 Create an application which have these formulas ready to use and can adapt the formula depending on what type of skirt I want to make - this way I'll know for sure that the calculations are correct, every time I calculate the measurements for a new skirt.
 
-## Basic Demands
+## Basic Functionality
 
 The application shall be able to recieve a measurement of the waistline (circumference) in cm, along with a choice of at least 2 skirt models and with this information be able to calculate the measurements that shall be drawn up and cut in order to make the skirt.
 
@@ -22,3 +22,16 @@ After recieving the instructions for a skirt model and performed the desired cal
 
 A list of the ten most recent, unique calculations shall be stored and displayed, containing the calculated skirts model type, waist measurement and length.
 
+
+##Code specifications
+
+The application will be written in PHP while using the MVC model and will focus on the following: 
+
+* Avoiding string dependencies and use of arrays
+* Implementing MVC correctly
+* No libraries or javascript is used
+* HTML follows web standards
+* The entire application will be displayed on one page only (index.php)
+* Error handling
+* Persistant storage is used
+* Make sure the application works in both Google Chrome, Mozilla Firefox and Internet Explorer.
