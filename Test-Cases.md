@@ -92,6 +92,6 @@ Instructions | Expected Results |
 
 Instructions | Expected Results | 
 ------------ | ---------------- | 
-|The browser is closed, then the page is re-opened after the browser is restarted. | The page is loaded, no pattern, instructions or calculations are displayed. The list of previous calculations has been cleared. |	
+|The browser is closed, then the page is re-opened after the browser is restarted. | The page is loaded, no pattern, instructions or calculations are displayed. The list of previous calculations remains. |	
 
 			
