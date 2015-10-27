@@ -88,10 +88,16 @@ Instructions | Expected Results |
 ------------ | ---------------- | 
 |The tab is closed, then the page is re-opened in a new tag. | The page is loaded, no pattern, instructions or calculations are displayed. The list of previous calculations remains. |
 
-### Test Case 3.3 – Session List & Pattern Generation - closed browser
+### Test Case 3.3 – Session List & Pattern Generation - Closed Browser -42 minutes
 
 Instructions | Expected Results | 
 ------------ | ---------------- | 
-|The browser is closed, then the page is re-opened after the browser is restarted. | The page is loaded, no pattern, instructions or calculations are displayed. The list of previous calculations remains. |	
+|The browser is closed, then the page is re-opened within  24 minutes (1440 seconds) after the browser is restarted. | The page is loaded, no pattern, instructions or calculations are displayed. The list of previous calculations remains. |	
+
+### Test Case 3.4 – Session List & Pattern Generation - Closed Browser + 42 minutes
+
+Instructions | Expected Results | 
+------------ | ---------------- | 
+|The browser is closed, then the page is re-opened + 24 minutes (1440 seconds) after the browser is restarted. | The page is loaded, no pattern, instructions or calculations are displayed. The list of previous calculations have been cleared. |	
 
 			
