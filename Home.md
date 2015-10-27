@@ -6,4 +6,4 @@
 * [Test Cases](https://github.com/cs222wa/1dv608-Project/wiki/Test-Cases)
 
 ###Links
-[Link to Application Web Page](http://cs222wa.node365.se/1dv608-project/index.php)
+[Application Web Page with Runnable Code](http://cs222wa.node365.se/1dv608-project/index.php)
