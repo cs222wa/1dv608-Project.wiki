@@ -100,4 +100,21 @@ Instructions | Expected Results |
 ------------ | ---------------- | 
 |The browser is closed, then the page is re-opened + 24 minutes (1440 seconds) after the browser is restarted. | The page is loaded, no pattern, instructions or calculations are displayed. The list of previous calculations have been cleared. |	
 
+### Test Case 3.5 – Google Chrome
+
+Instructions | Expected Results | 
+------------ | ---------------- | 
+| Application is opened in Google Chrome, performing previous test cases. | All test cases passes |	
+
+### Test Case 3.6 – Mozilla FireFox
+
+Instructions | Expected Results | 
+------------ | ---------------- | 
+| Application is opened in Mozilla FireFox, performing previous test cases. | All test cases passes |	
+
+### Test Case 3.7 – Internet Explorer
+
+Instructions | Expected Results | 
+------------ | ---------------- | 
+| Application is opened in Internet Explorer, performing previous test cases. | All test cases passes |	
 			
